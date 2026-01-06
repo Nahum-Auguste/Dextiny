@@ -1,0 +1,23 @@
+:root {
+    --bg-color: rgb(9, 25, 37);
+    --text-color: rgb(219, 219, 219);
+}
+
+@font-face {
+    font-family: 'Jost';
+    src: url('assets/fonts/jost/Jost-VariableFont_wght.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    text-align: center;
+    font-family: 'Futura-Book';
+}
+
+#title {
+    font-size: 4.5rem;
+}
